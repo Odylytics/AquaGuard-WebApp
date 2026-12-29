@@ -23,9 +23,17 @@
 
 ## 📱 Screenshots
 
-| Admin Dashboard | Live Flood Map | Rescue Operations | Citizen SOS | Safety Guides |
-|:---:|:---:|:---:|:---:|:---:|
-| ![Admin Dashboard](placeholder-admin-dashboard.png) | ![Live Map](placeholder-live-map.png) | ![Rescue Ops](placeholder-rescue-ops.png) | ![SOS Page](placeholder-sos-page.png) | ![Safety Guides](placeholder-safety-guides.png) |
+<p align="center"><img src="docs/images/live-flood-map.webp" alt="Live flood map of Đà Nẵng with flood zones, SOS requests, rescuers and family members" width="850"></p>
+
+| Admin Dashboard | Rescue Operations |
+|:---:|:---:|
+| <img src="docs/images/admin-dashboard.webp" alt="Admin dashboard with user, rescuer and SOS counts" width="420"> | <img src="docs/images/rescue-operations.webp" alt="Rescue request queue sorted by priority, with request details" width="420"> |
+
+| Citizen SOS | Safety Guides |
+|:---:|:---:|
+| <img src="docs/images/citizen-sos.webp" alt="Citizen SOS page showing a request in progress and its rescue team" width="420"> | <img src="docs/images/safety-guides.webp" alt="Emergency numbers and flood safety guides" width="420"> |
+
+<sub>All names, requests and flood zones in these screenshots are sample data.</sub>
 
 ---
 
